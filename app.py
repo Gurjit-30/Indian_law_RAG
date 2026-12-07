@@ -4,8 +4,25 @@ from pathlib import Path
 
 import gradio as gr
 
+try:
+    import spaces
+except ImportError:
+
+    class _SpacesFallback:
+        @staticmethod
+        def GPU(fn):
+            return fn
+
+    spaces = _SpacesFallback()
+
 from rag.config import CHROMA_DIR, DATA_DIR
 from rag.query import ask_lawyer
+
+
+@spaces.GPU
+def _zero_gpu_placeholder() -> None:
+    """Register a @spaces.GPU function so ZeroGPU Spaces pass startup checks."""
+    pass
 
 
 def _startup_notice() -> str:
