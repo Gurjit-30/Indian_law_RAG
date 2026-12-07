@@ -1,0 +1,6 @@
+law_chroma_db/
+.env
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+venv/
