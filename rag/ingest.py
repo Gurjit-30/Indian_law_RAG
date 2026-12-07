@@ -27,10 +27,10 @@ _collection: Collection | None = None
 
 
 def get_embed_model() -> SentenceTransformer:
-    """Lazily load and cache the sentence-transformers embedding model."""
+    """Lazily load and cache the sentence-transformers embedding model on CPU."""
     global _embed_model
     if _embed_model is None:
-        _embed_model = SentenceTransformer(EMBED_MODEL_NAME)
+        _embed_model = SentenceTransformer(EMBED_MODEL_NAME, device="cpu")
     return _embed_model
 
 
