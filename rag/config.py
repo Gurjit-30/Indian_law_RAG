@@ -19,7 +19,7 @@ EMBED_MODEL_NAME: str = "BAAI/bge-small-en-v1.5"
 EMBED_BATCH_SIZE: int = 64
 CHROMA_BATCH_LIMIT: int = 5000
 
-GEMINI_MODEL_NAME: str = "gemini-2.5-flash"
+GEMINI_MODEL_NAME: str = "gemini-3.5-flash-lite"
 
 
 def get_gemini_api_key() -> str:

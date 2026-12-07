@@ -20,7 +20,7 @@ A Retrieval-Augmented Generation (RAG) assistant for Indian legal documents. Upl
                                                                    |
                                                                    v
 +-------------------+     +------------------------+     +--------------------+
-|   Gradio Web UI   | <-- |   Gemini 2.5 Flash     | <-- | ChromaDB Persistent|
+|   Gradio Web UI   | <-- | Gemini 3.5 Flash-Lite | <-- | ChromaDB Persistent|
 |     (app.py)      |     |  Grounded Answer +     |     | (./law_chroma_db)  |
 |                   |     |  Source Citations      |     |                    |
 +-------------------+     +------------------------+     +--------------------+
